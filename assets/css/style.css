@@ -289,9 +289,8 @@ strong { font-weight: 600; color: var(--ink); }
 .timeline__what strong { display: block; font-size: 1rem; }
 .timeline__what span { display: block; color: var(--ink-soft); font-size: 0.9rem; line-height: 1.5; }
 
-/* ===== Cards (projects + hobbies) ===== */
+/* ===== Project cards ===== */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; }
-.cards--3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .card {
   display: block; padding: 22px; background: var(--bg-soft); border: 1px solid var(--line);
   border-radius: var(--radius); box-shadow: var(--shadow); color: var(--ink);
@@ -307,16 +306,7 @@ strong { font-weight: 600; color: var(--ink); }
 .card__stat i { margin-right: 2px; }
 .card__name { font-size: 1.08rem; font-weight: 600; margin-bottom: 6px; }
 .card__desc { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.55; }
-.card__link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500; color: var(--accent); }
 .cards__more { margin-top: 18px; font-size: 0.9rem; color: var(--ink-faint); }
-
-.card--hobby { text-align: left; }
-.hobby__icon {
-  width: 48px; height: 48px; display: inline-flex; align-items: center; justify-content: center;
-  border-radius: 12px; font-size: 1.35rem; margin-bottom: 14px;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 18%, transparent), color-mix(in srgb, var(--accent2) 22%, transparent));
-  color: var(--accent);
-}
 
 /* ===== Contact ===== */
 .section--contact { text-align: center; }
@@ -393,7 +383,7 @@ strong { font-weight: 600; color: var(--ink); }
   .venue { max-width: 100%; line-height: 1.5; }
   .pub__link { margin-left: 0; min-height: 44px; padding: 0 4px; }
   .timeline-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .cards, .cards--3 { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
   .card { padding: 20px; border-radius: 8px; }
   .card__top { flex-wrap: wrap; gap: 8px; }
   .card__name, .card__desc, .pub__title, .pub__authors, .contact__lead { overflow-wrap: anywhere; }
